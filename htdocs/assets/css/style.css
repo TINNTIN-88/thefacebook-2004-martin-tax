@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #e7ebf2;
+    font-family: "Verdana", sans-serif;
+}
+
+.navbar {
+    background: #3b5998;
+    color: white;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.nav-left {
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+.nav-center a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.nav-center a:hover {
+    text-decoration: underline;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+}
+
+.container {
+    width: 900px;
+    margin: 20px auto;
+    display: flex;
+    gap: 15px;
+}
+
+.sidebar {
+    width: 180px;
+    background: white;
+    border: 1px solid #bfc8d8;
+    padding: 10px;
+    height: fit-content;
+}
+
+.sidebar h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    border-bottom: 1px solid #bfc8d8;
+    padding-bottom: 4px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    padding: 5px 0;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.sidebar ul li:hover {
+    text-decoration: underline;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.profile-card,
+.feed-box {
+    background: white;
+    border: 1px solid #bfc8d8;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.avatar {
+    width: 120px;
+    border: 1px solid #bfc8d8;
+    padding: 3px;
+}
+
+.profile-details {
+    margin-left: 10px;
+    
+}
+
+.info-list {
+    list-style: none;
+    padding: 0;
+}
+
+h2, h3 {
+    margin-top: 0;
+    color: #2e3a59;
+}
+
+.profile-page h3,
+.creators-page h3 {
+    border-bottom: none !important;
+}
